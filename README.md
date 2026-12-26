@@ -1,6 +1,6 @@
 # Notes app
 
-React + TypeScript + Tailwind, ASP.NET Core (.NET 10) minimal API, PostgreSQL.
+React + TypeScript + Tailwind, ASP.NET Core (.NET 11) minimal API, PostgreSQL.
 
 Needs: .NET 10 SDK, Node 22+, and Docker (or a local PostgreSQL).
 
